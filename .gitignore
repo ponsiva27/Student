@@ -1,0 +1,34 @@
+# --- Maven / Java Build Output ---
+target/
+*.jar
+*.war
+*.class
+
+# --- Secrets & Local Environment ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- IntelliJ IDEA & Editor Files ---
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# --- Logs & Temp Files ---
+*.log
+logs/
+tmp/
+
+# --- OS Clutter ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Terraform (for Step 4 later) ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
